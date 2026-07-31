@@ -14,7 +14,7 @@
     "pie-chart"
   ],
   "author": "gonwe",
-  "license": "ISC",
+  "license": "MIT",
   "devDependencies": {
     "@antv/g2plot": "^2.4.25",
     "svelte": "^3.55.1"
