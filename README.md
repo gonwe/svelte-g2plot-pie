@@ -67,3 +67,11 @@ Pass G2Plot [Pie chart options](https://g2plot.antv.vision/en/docs/api/plots/pie
 ## License
 
 [MIT](./LICENSE)
+
+## 简体中文
+
+基于 AntV/G2Plot 的 Svelte 饼图组件。
+
+安装：`npm install svelte-g2plot-pie`，也可使用 pnpm 或 yarn。将数据传入 `data`（包含 type 和 value 的对象数组），通过可选的 `options` 自定义 G2Plot 饼图配置。点击扇区时触发 `element:click`，数据项位于 `event.detail`。
+
+完整示例和参数说明见上方英文文档。许可证：MIT。
