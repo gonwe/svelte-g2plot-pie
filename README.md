@@ -1,5 +1,9 @@
 # svelte-g2plot-pie
 
+> **Legacy component:** Retained for existing consumers and historical reference. No new features are planned; verify compatibility before use. Published package versions are not removed.
+>
+> **历史组件：** 保留给已有使用者及历史参考，不再计划新增功能；使用前请核对兼容性，保留已发布的软件包。
+
 [English](#svelte-g2plot-pie) | [简体中文](#简体中文)
 
 Maintainer: [gonwe](https://github.com/gonwe) · [Project standards](https://github.com/gonwe/gonwe/blob/main/PROJECT_STANDARDS.md)
