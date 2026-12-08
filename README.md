@@ -1,5 +1,9 @@
 # svelte-g2plot-pie
 
+[English](#svelte-g2plot-pie) | [简体中文](#简体中文)
+
+Maintainer: [gonwe](https://github.com/gonwe) · [Project standards](https://github.com/gonwe/gonwe/blob/main/PROJECT_STANDARDS.md)
+
 [![npm version](https://img.shields.io/npm/v/svelte-g2plot-pie)](https://www.npmjs.com/package/svelte-g2plot-pie)
 [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![svelte](https://img.shields.io/badge/svelte-%5E3.55-ff3e00)](https://svelte.dev)
